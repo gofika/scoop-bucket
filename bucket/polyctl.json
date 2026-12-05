@@ -1,19 +1,19 @@
 {
-    "version": "0.6.2",
+    "version": "0.6.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gofika/polyctl/releases/download/v0.6.2/polyctl_0.6.2_windows_amd64.zip",
+            "url": "https://github.com/gofika/polyctl/releases/download/v0.6.3/polyctl_0.6.3_windows_amd64.zip",
             "bin": [
                 "polyctl.exe"
             ],
-            "hash": "08bed820b31fbd152caee153a5cb0d0b487b092df6d7e5657b1b045fee56884f"
+            "hash": "b76db3275659a226bfcf11bdc9422c2e5db83824e4e739ea5024ac758f0467e5"
         },
         "arm64": {
-            "url": "https://github.com/gofika/polyctl/releases/download/v0.6.2/polyctl_0.6.2_windows_arm64.zip",
+            "url": "https://github.com/gofika/polyctl/releases/download/v0.6.3/polyctl_0.6.3_windows_arm64.zip",
             "bin": [
                 "polyctl.exe"
             ],
-            "hash": "20fa51c54fe215142e4c188cc1f0b126bb5cd5d45ee0c3aaf68d74524ddb09ef"
+            "hash": "55376ff737dc8cf2e723875980725fb02f9728cf1c28793d5497b6a4c85a2aee"
         }
     },
     "homepage": "https://github.com/gofika/polyctl",
