@@ -1,22 +1,22 @@
 {
-    "version": "0.13.0",
+    "version": "0.14.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gofika/polyctl/releases/download/v0.13.0/polyctl_0.13.0_windows_amd64.zip",
+            "url": "https://github.com/gofika/polyctl/releases/download/v0.14.0/polyctl_0.14.0_windows_amd64.zip",
             "bin": [
                 "polyctl.exe"
             ],
-            "hash": "15cca1e492e4a8bc6ab8a3f83ae0f9493b970b714407f4e704ccdea4d566d330"
+            "hash": "301dd834e1c29cd801c3c215a1c25cb994b55cbad6c741cbe11e97cff714f926"
         },
         "arm64": {
-            "url": "https://github.com/gofika/polyctl/releases/download/v0.13.0/polyctl_0.13.0_windows_arm64.zip",
+            "url": "https://github.com/gofika/polyctl/releases/download/v0.14.0/polyctl_0.14.0_windows_arm64.zip",
             "bin": [
                 "polyctl.exe"
             ],
-            "hash": "99d257357647d670b854b65ee098092042a1c851e0ffeef6e2b310a620347658"
+            "hash": "5c5a218131196d99d9ce3abac4a7d8ecb2aae409b15be40dfa4b11dbbf76f594"
         }
     },
-    "homepage": "https://github.com/gofika/polyctl",
+    "homepage": "https://polyctl.top",
     "license": "MIT",
-    "description": "Manage domains, DNS and cloud resources across platforms"
+    "description": "Swiss Army knife for cloud and domains: DNS, servers, certificates"
 }
